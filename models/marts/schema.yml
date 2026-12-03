@@ -1,10 +1,11 @@
 version: 2
 
 models:
-  - name: customer_orders
+  - name: dim_customers
     description: Order metrics aggregated by customer.
     columns:
       - name: customer_id
         tests:
           - not_null
           - unique
+  
